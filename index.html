@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Айтбеков Актан - Мои проекты</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #1c2b36; color: #fff; margin:0; padding:0; }
+        header { text-align:center; padding:40px; }
+        h1 { margin:0; font-size:2.5em; }
+        h2 { margin-top:40px; }
+        section { text-align:center; margin:40px 0; }
+        .projects { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+        .project-card { background:#2c3e50; padding:20px; border-radius:12px; width:300px; }
+        iframe { width:100%; border-radius:8px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Айтбеков Актан</h1>
+    <p>Ученик 26 школы</p>
+</header>
+
+<section>
+    <h2>Мой AI проект</h2>
+    <p>AI помощник для спорта</p>
+    <!-- сюда вставляй ссылку на локальный запуск или сервер -->
+    <iframe src="http://127.0.0.1:8000" height="500"></iframe>
+</section>
+
+<section>
+    <h2>Мои видео проекты</h2>
+    <div class="projects">
+        <!-- пример вставки видео с Google Drive -->
+        <div class="project-card">
+            <iframe src="ССЫЛКА_ВИДЕО_1" height="200"></iframe>
+        </div>
+        <div class="project-card">
+            <iframe src="ССЫЛКА_ВИДЕО_2" height="200"></iframe>
+        </div>
+        <div class="project-card">
+            <iframe src="ССЫЛКА_ВИДЕО_3" height="200"></iframe>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
